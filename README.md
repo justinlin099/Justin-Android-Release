@@ -30,3 +30,10 @@ The new device tree synced successfully and Soong generated build
 rules from the relocated modules. Two attempts at the module build
 encountered NUL bytes in generated Ninja files on the build volume.
 The module build and handset validation are pending.
+
+The lilac and yoshino-common repositories now use the same
+`lineage-24.0` branches as LineageOS. Both product configurations
+select the shared media modules. EvoX uses the platform light HIDL
+definition and adds the GMS ION policy when built with `WITH_GMS=true`.
+LineageOS uses the device light HIDL definition when the platform
+definition is absent.
