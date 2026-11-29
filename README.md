@@ -37,3 +37,6 @@ select the shared media modules. EvoX uses the platform light HIDL
 definition and adds the GMS ION policy when built with `WITH_GMS=true`.
 LineageOS uses the device light HIDL definition when the platform
 definition is absent.
+
+The current build pins the upstream hostapd source. The device tree
+continues to declare the lilac WPA3-SAE hotspot support.
