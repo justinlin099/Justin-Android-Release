@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <manifest>
   <remote name="lilac-forks" fetch="ssh://git@github.com/" />
-  <project path="device/sony/lilac" name="justinlin099/android_device_sony_lilac" remote="lilac-forks" revision="ed6f6c629016a772e74428803350cd0580dcd69a" upstream="refs/heads/lineage-24.0" dest-branch="refs/heads/lineage-24.0" />
+  <project path="device/sony/lilac" name="justinlin099/android_device_sony_lilac" remote="lilac-forks" revision="a1bab43411b914e7aacb42fef5883f33ed2f43ca" upstream="refs/heads/lineage-24.0" dest-branch="refs/heads/lineage-24.0" />
   <project path="device/sony/yoshino-common" name="justinlin099/android_device_sony_yoshino-common" remote="lilac-forks" revision="1663001f764265ec45bc378f039577090034fd45" upstream="refs/heads/lineage-24.0" dest-branch="refs/heads/lineage-24.0" />
 </manifest>
