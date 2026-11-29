@@ -1,6 +1,10 @@
-<img width="2000" height="1000" alt="圖片" src="https://github.com/user-attachments/assets/e24f44bc-813c-4c15-b957-0297c2951306" />
-<img width="1984" height="1116" alt="IvlZLyc" src="https://github.com/user-attachments/assets/260e43f1-78c9-4821-aa67-fac1804369c2" />
+# Xperia XZ1 Compact device sources for LineageOS 24.0
 
+`lilac-device.xml` is a local manifest for clean LineageOS 24.0
+checkouts. Place it in `.repo/local_manifests/` and sync the
+`device/sony/lilac` and `device/sony/yoshino-common` projects.
+The other platform, kernel and vendor projects are configured by
+the rest of your LineageOS manifest.
 
-# Justin-Android-Release
-Release Page for my ROMs
+Both device repositories use the same `lineage-24.0` branches
+and revisions as the EvoX device-tree manifest.
