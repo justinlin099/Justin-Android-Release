@@ -2,7 +2,7 @@
 
 This branch moves the msm8998 Qualcomm media modules into the Yoshino
 device tree. The G8441 OTA tested on 2026-11-29 is pinned on
-[`lineage-24.0-evox-lilac`](../lineage-24.0-evox-lilac).
+[`lineage-24.0-evox-lilac`](https://github.com/justinlin099/Justin-Android-Release/tree/lineage-24.0-evox-lilac).
 
 ```sh
 repo init -u https://github.com/justinlin099/Justin-Android-Release.git -b lineage-24.0-evox-lilac-device
@@ -25,3 +25,8 @@ including two after reboot. SELinux was enforcing and netd was running.
 `tested-source-revisions.tsv` lists the baseline revisions and the
 corresponding tested source. Where GitHub could not accept the shallow
 history, the published commit has the exact tested Git tree.
+
+The new device tree synced successfully and Soong generated build
+rules from the relocated modules. Two attempts at the module build
+encountered NUL bytes in generated Ninja files on the build volume.
+The module build and handset validation are pending.
