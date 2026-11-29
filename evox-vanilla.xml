@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8'?>
+<manifest>
+  <include name="default.xml" />
+  <remove-project name="LineageOS/android_packages_apps_Twelve" path="packages/apps/Twelve" />
+  <project name="justinlin099/android_packages_apps_Twelve" path="packages/apps/Twelve" revision="4c7c1786e5439f5f310edfa204b96a363937bbd5" upstream="refs/heads/lineage-24.0-evox-lilac" dest-branch="refs/heads/lineage-24.0-evox-lilac" remote="lilac-forks" />
+</manifest>

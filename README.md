@@ -40,3 +40,7 @@ definition is absent.
 
 The current build pins the upstream hostapd source. The device tree
 continues to declare the lilac WPA3-SAE hotspot support.
+
+The GMS manifest uses upstream Twelve. GMS packages do not include the
+app. For a non-GMS build, initialize with `-m evox-vanilla.xml` and set
+`WITH_GMS=false` to retain the lilac Twelve fixes.
