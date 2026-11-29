@@ -1,0 +1,5 @@
+soong_namespace {
+    imports: [
+        "device/sony/yoshino-common/hardware/qcom-caf",
+    ],
+}
