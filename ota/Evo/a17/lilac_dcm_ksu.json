@@ -1,12 +1,12 @@
 {
   "response": [
     {
-      "timestamp": 1796179337,
-      "filename": "EvolutionX-17.0-20261202-lilac-DCM-12.4-Unofficial-KSU.zip",
-      "md5": "ba1701869950978a5f05088562bff808",
-      "sha256": "f483d81f94fee8e9f7c739ce363ff74c8f08d4c31b52e246808e47bb4b2cea90",
-      "size": 2979156932,
-      "download": "https://sourceforge.net/projects/justin-android-release/files/Releases/XZ1C/EvolutionX/EvolutionX-17.0-20261202-lilac-DCM-12.4-Unofficial-KSU/EvolutionX-17.0-20261202-lilac-DCM-12.4-Unofficial-KSU.zip/download",
+      "timestamp": 1796220069,
+      "filename": "EvolutionX-17.0-20261203-lilac-DCM-12.4-Unofficial-KSU.zip",
+      "md5": "256b9efd383c29fab37d921ccc038fc2",
+      "sha256": "ff64678d60dbee3bcf62cae386d9a1d9f66cc701db361bdfb7ed1cff4236a0c6",
+      "size": 2979323685,
+      "download": "https://sourceforge.net/projects/justin-android-release/files/Releases/XZ1C/EvolutionX/EvolutionX-17.0-20261203-lilac-DCM-12.4-Unofficial-KSU/EvolutionX-17.0-20261203-lilac-DCM-12.4-Unofficial-KSU.zip/download",
       "version": "12.4",
       "maintainer": "justinlin099",
       "os_patch_level": "2026-11-01",
