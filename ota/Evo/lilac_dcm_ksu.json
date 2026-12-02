@@ -1,1 +1,29 @@
-{ "response": [ { "timestamp": 1780262430, "filename": "EvolutionX-15.0-20260601-lilac-DCM-10.17-Unofficial-KSU.zip", "md5": "b55d3764b613448e47980c16729c75eb", "size": 2509304863, "download": "https://sourceforge.net/projects/justin-android-release/files/Releases/XZ1C/EvolutionX/EvolutionX-15.0-20260601-lilac-DCM-10.17-Unofficial-KSU/EvolutionX-15.0-20260601-lilac-DCM-10.17-Unofficial-KSU.zip/download", "version": "15.0", "maintainer": "justinlin099", "forum": "https://xdaforums.com/t/rom-evolutionx-10-16-unofficial-a15-qpr2-ksu-2026-05-23.4787019/", "firmware": "", "paypal": "" } ] }
+{
+  "response": [
+    {
+      "timestamp": 1796179336,
+      "filename": "A15-to-A17-Online-Bridge-EvoX-SO-02K-r2.zip",
+      "md5": "7545f2e39dc89de6c094c345bb3f3798",
+      "sha256": "9d515486869763854e0ee02c1749465979f61c29f55027c57b0c1bf59ab17fa4",
+      "size": 31019843,
+      "download": "https://sourceforge.net/projects/justin-android-release/files/Releases/XZ1C/EvolutionX/A15-to-A17-Online-Bridge-EvoX-SO-02K-r2/A15-to-A17-Online-Bridge-EvoX-SO-02K-r2.zip/download",
+      "version": "15.0 (A17 Migration Bridge)",
+      "maintainer": "justinlin099",
+      "forum": "https://xdaforums.com/t/rom-evolutionx-10-16-unofficial-a15-qpr2-ksu-2026-05-23.4787019/",
+      "firmware": "",
+      "paypal": ""
+    },
+    {
+      "timestamp": 1780262430,
+      "filename": "EvolutionX-15.0-20260601-lilac-DCM-10.17-Unofficial-KSU.zip",
+      "md5": "b55d3764b613448e47980c16729c75eb",
+      "size": 2509304863,
+      "download": "https://sourceforge.net/projects/justin-android-release/files/Releases/XZ1C/EvolutionX/EvolutionX-15.0-20260601-lilac-DCM-10.17-Unofficial-KSU/EvolutionX-15.0-20260601-lilac-DCM-10.17-Unofficial-KSU.zip/download",
+      "version": "15.0",
+      "maintainer": "justinlin099",
+      "forum": "https://xdaforums.com/t/rom-evolutionx-10-16-unofficial-a15-qpr2-ksu-2026-05-23.4787019/",
+      "firmware": "",
+      "paypal": ""
+    }
+  ]
+}
