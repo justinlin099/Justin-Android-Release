@@ -1,0 +1,17 @@
+[
+  {
+    "datetime": 1796329830,
+    "files": [
+      {
+        "filename": "lineage-24.0-20261203-UNOFFICIAL-lilac.zip",
+        "sha256": "ebb4336c021785d300084e51414a93222fd55642e0c0f6dc708237a78937b465",
+        "size": 1172581401,
+        "os_patch_level": "2026-11-01",
+        "os_sdk_level": 37,
+        "url": "https://sourceforge.net/projects/justin-android-release/files/Releases/XZ1C/LineageOS/lineage-24.0-20261203-UNOFFICIAL-lilac/lineage-24.0-20261203-UNOFFICIAL-lilac.zip/download"
+      }
+    ],
+    "type": "UNOFFICIAL",
+    "version": "24.0"
+  }
+]

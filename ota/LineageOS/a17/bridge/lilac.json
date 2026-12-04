@@ -1,0 +1,14 @@
+{
+  "response": [
+    {
+      "datetime": 1796329830,
+      "filename": "lineage-24.0-20261203-UNOFFICIAL-lilac.zip",
+      "id": "ebb4336c021785d300084e51414a93222fd55642e0c0f6dc708237a78937b465",
+      "sha256": "ebb4336c021785d300084e51414a93222fd55642e0c0f6dc708237a78937b465",
+      "romtype": "unofficial",
+      "size": 1172581401,
+      "url": "https://downloads.sourceforge.net/project/justin-android-release/Releases/XZ1C/LineageOS/lineage-24.0-20261203-UNOFFICIAL-lilac/lineage-24.0-20261203-UNOFFICIAL-lilac.zip",
+      "version": "24.0"
+    }
+  ]
+}

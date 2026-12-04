@@ -1,14 +1,14 @@
 [
   {
-    "datetime": 1796183796,
+    "datetime": 1796322595,
     "files": [
       {
-        "filename": "lineage-24.0-20261202-UNOFFICIAL-lilac-DCM-KSU.zip",
-        "sha256": "69cc91bbccb0327388c11bc5db68169564eb290c8e9024b8dddad8a8e7667ec6",
-        "size": 1172096707,
-        "url": "https://sourceforge.net/projects/justin-android-release/files/Releases/XZ1C/LineageOS/lineage-24.0-20261202-UNOFFICIAL-lilac-DCM-KSU/lineage-24.0-20261202-UNOFFICIAL-lilac-DCM-KSU.zip/download",
+        "filename": "lineage-24.0-20261203-UNOFFICIAL-lilac-DCM-KSU.zip",
+        "sha256": "69a6227e0543519a2c8304f19d11268e5a2a358b0b87588ccdb590827ca40ca3",
+        "size": 1172123125,
         "os_patch_level": "2026-11-01",
-        "os_sdk_level": 37
+        "os_sdk_level": 37,
+        "url": "https://sourceforge.net/projects/justin-android-release/files/Releases/XZ1C/LineageOS/lineage-24.0-20261203-UNOFFICIAL-lilac-DCM-KSU/lineage-24.0-20261203-UNOFFICIAL-lilac-DCM-KSU.zip/download"
       }
     ],
     "type": "UNOFFICIAL",

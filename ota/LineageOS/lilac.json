@@ -1,1 +1,23 @@
-{ "response": [ { "datetime": 1779470689, "filename": "lineage-22.2-20260522-UNOFFICIAL-lilac.zip", "id": "67f13559c49c6be967bd23f236fabc99be2a19b2a570c05818e8cb8e95373343", "romtype": "unofficial", "size": 1043562705, "url": "https://sourceforge.net/projects/justin-android-release/files/Releases/XZ1C/LineageOS/lineage-22.2-20260522-UNOFFICIAL-lilac/lineage-22.2-20260522-UNOFFICIAL-lilac.zip/download", "version": "22.2" } ] }
+{
+  "response": [
+    {
+      "datetime": 1796329829,
+      "filename": "lineage-22.2-20261204-lilac-A17-Bridge.zip",
+      "id": "7c11764243b3e5a9ecb1f010143a50ab55c6fb9391f1df4d5545dae112b700b4",
+      "romtype": "unofficial",
+      "size": 31367747,
+      "url": "https://sourceforge.net/projects/justin-android-release/files/Releases/XZ1C/LineageOS/lineage-22.2-20261204-lilac-A17-Bridge/lineage-22.2-20261204-lilac-A17-Bridge.zip/download",
+      "version": "22.2",
+      "sha256": "7c11764243b3e5a9ecb1f010143a50ab55c6fb9391f1df4d5545dae112b700b4"
+    },
+    {
+      "datetime": 1779470689,
+      "filename": "lineage-22.2-20260522-UNOFFICIAL-lilac.zip",
+      "id": "67f13559c49c6be967bd23f236fabc99be2a19b2a570c05818e8cb8e95373343",
+      "romtype": "unofficial",
+      "size": 1043562705,
+      "url": "https://sourceforge.net/projects/justin-android-release/files/Releases/XZ1C/LineageOS/lineage-22.2-20260522-UNOFFICIAL-lilac/lineage-22.2-20260522-UNOFFICIAL-lilac.zip/download",
+      "version": "22.2"
+    }
+  ]
+}
