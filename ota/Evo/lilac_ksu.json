@@ -2,16 +2,16 @@
   "response": [
     {
       "timestamp": 1796092165,
-      "filename": "EvolutionX-15.0-20261203-lilac-A17-Bridge.zip",
+      "filename": "EvolutionX-15.0-20261203-lilac-A17-Bridge-KSU.zip",
       "md5": "2c57d386b30fc75658beda4e28c49e68",
-      "sha256": "0dc75b0544548573db662c01f9dd4e27a8577eec7640065181d909fbbd92fe77",
       "size": 31313997,
-      "download": "https://sourceforge.net/projects/justin-android-release/files/Releases/XZ1C/EvolutionX/EvolutionX-15.0-20261203-lilac-A17-Bridge/EvolutionX-15.0-20261203-lilac-A17-Bridge.zip/download",
+      "download": "https://sourceforge.net/projects/justin-android-release/files/Releases/XZ1C/EvolutionX/EvolutionX-15.0-20261203-lilac-A17-Bridge-KSU/EvolutionX-15.0-20261203-lilac-A17-Bridge-KSU.zip/download",
       "version": "15.0 (Install bridge before A17)",
       "maintainer": "justinlin099",
       "forum": "https://xdaforums.com/t/rom-evolutionx-10-16-unofficial-a15-qpr2-ksu-2026-05-23.4787019/",
       "firmware": "",
-      "paypal": ""
+      "paypal": "",
+      "sha256": "0dc75b0544548573db662c01f9dd4e27a8577eec7640065181d909fbbd92fe77"
     },
     {
       "timestamp": 1780260080,
