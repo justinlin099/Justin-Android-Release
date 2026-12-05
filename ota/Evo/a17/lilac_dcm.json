@@ -1,1 +1,19 @@
-{"response":[]}
+{
+  "response": [
+    {
+      "filename": "EvolutionX-17.0-20261205-lilac-DCM-12.4-Unofficial.zip",
+      "sha256": "626c826c85740ad453a9e3961d0db051389fcf1e5ce8d18b9b82bda406d6fe19",
+      "size": 2979006837,
+      "os_patch_level": "2026-11-01",
+      "os_sdk_level": 37,
+      "timestamp": 1796446068,
+      "md5": "ce9f8f772227d4d506df8e2271176591",
+      "download": "https://sourceforge.net/projects/justin-android-release/files/Releases/XZ1C/EvolutionX/EvolutionX-17.0-20261205-lilac-DCM-12.4-Unofficial/EvolutionX-17.0-20261205-lilac-DCM-12.4-Unofficial.zip/download",
+      "version": "17.0",
+      "maintainer": "justinlin099",
+      "firmware": "",
+      "paypal": "",
+      "forum": "https://xdaforums.com/t/rom-evolutionx-10-16-unofficial-a15-qpr2-ksu-2026-05-23.4787019/"
+    }
+  ]
+}
